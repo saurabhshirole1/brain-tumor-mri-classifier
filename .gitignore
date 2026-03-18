@@ -1,0 +1,67 @@
+# ── Virtual Environment ───────────────────────────────────────────────────────
+myenv/
+venv/
+env/
+.env/
+.venv/
+
+# ── Python Cache ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Jupyter Notebook ──────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Model Weights (use Git LFS if you want to track these) ───────────────────
+# Uncomment the line below to ignore weights file (if using cloud storage instead)
+# *.h5
+# *.weights.h5
+
+# ── Dataset & Data Files ──────────────────────────────────────────────────────
+data/
+datasets/
+*.csv
+*.zip
+*.tar.gz
+
+# ── Logs & Outputs ────────────────────────────────────────────────────────────
+logs/
+*.log
+runs/
+outputs/
+
+# ── TensorFlow / Keras ────────────────────────────────────────────────────────
+*.ckpt
+*.ckpt.index
+*.ckpt.data-00000-of-00001
+checkpoint
+saved_model/
+
+# ── Streamlit ─────────────────────────────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── OS Files ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE & Editor ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── Environment Variables ─────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ── Temporary Files ───────────────────────────────────────────────────────────
+*.tmp
+*.temp
+*.swp
+*.bak
