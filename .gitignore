@@ -12,10 +12,6 @@ __pycache__/
 *.pyd
 .Python
 
-# ── Jupyter Notebook ──────────────────────────────────────────────────────────
-.ipynb_checkpoints/
-*.ipynb_checkpoints
-
 # ── Model Weights (use Git LFS if you want to track these) ───────────────────
 # Uncomment the line below to ignore weights file (if using cloud storage instead)
 # *.h5
