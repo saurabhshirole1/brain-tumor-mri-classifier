@@ -81,7 +81,7 @@ brain_tumor_app/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/brain-tumor-app.git
+git clone https://github.com/saurabhshirole1/brain-tumor-classifier.git
 cd brain-tumor-app
 ```
 
@@ -149,17 +149,7 @@ pip install -r requirements.txt
 
 Your app will be live at:
 ```
-https://your-username-brain-tumor-app-xxxx.streamlit.app
-```
-
-### Git LFS (for large weights file)
-```bash
-git lfs install
-git lfs track "*.h5"
-git add .gitattributes
-git add .
-git commit -m "Brain Tumor MRI Classifier"
-git push -u origin main
+https://brain-tumor-mri-images-classifier.streamlit.app/
 ```
 
 ---
